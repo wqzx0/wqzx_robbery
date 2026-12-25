@@ -1,0 +1,7 @@
+{
+    "safe": "Otevřít trezor",
+    "register": "Vykrást pokladnu",
+    "failed": "Toto místo není dostupné nebo vám chybí potřebný předmět.",
+    "reward": "Získali jste $%s.",
+    "alert": "Probíhá loupež. Místo je označeno na mapě."
+}

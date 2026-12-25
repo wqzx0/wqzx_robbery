@@ -1,0 +1,7 @@
+{
+    "safe": "Crack safe",
+    "register": "Rob register",
+    "failed": "This location is unavailable or you lack the required item.",
+    "reward": "You collected $%s.",
+    "alert": "Robbery in progress. Location marked on the map."
+}
