@@ -33,7 +33,3 @@ Target a configured location with ox_target and complete the timed action. Verif
 ## Languages
 
 English is the default. Set `Config.Locale = 'cs'` in [shared/config.lua](shared/config.lua) for Czech. Edit [English](locales/en.json) or [Czech](locales/cs.json) translations and restart the resource to apply changes.
-
-## Credits and license
-
-Adapted by [WQZX](https://github.com/wqzx0) from [nwvh/wx_robbery](https://github.com/nwvh/wx_robbery). See [LICENSE](LICENSE).
